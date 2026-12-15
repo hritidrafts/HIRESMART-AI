@@ -1,0 +1,45 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Job Matcher Agent",
+    "kind": "process",
+    "type": "agent",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "430f7c83-354c-4299-a44a-6c41c6fcdbfd",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Job Matcher Agent",
+        "kind": "package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Agent",
+      "name": "Job Matcher Agent",
+      "package": {
+        "key": "ca474e94-3417-499d-aa1f-e35a05e18eb5"
+      },
+      "packageName": "HIRESMART.AI.agent.Job.Matcher.Agent",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Portable",
+      "agentMemory": false,
+      "isConversational": false,
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "tags": []
+    },
+    "locks": [],
+    "key": "e6a3f1da-16b5-4c33-92c8-60f05ae999af",
+    "files": []
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Soft Skill Agent",
+    "kind": "process",
+    "type": "agent",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "277f5ef7-e475-4193-9dbc-d9a0bf79211f",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Soft Skill Agent",
+        "kind": "package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Agent",
+      "name": "Soft Skill Agent",
+      "package": {
+        "key": "2a597f28-90cd-48bb-94bb-d09de0ad026c"
+      },
+      "packageName": "HIRESMART.AI.agent.Soft.Skill.Agent",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Portable",
+      "agentMemory": false,
+      "isConversational": false,
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "tags": []
+    },
+    "locks": [],
+    "key": "fe5841d1-5f23-4784-a63a-09184b4b3f6f",
+    "files": []
+  }
+}

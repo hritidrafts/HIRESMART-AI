@@ -1,0 +1,54 @@
+{
+  "fileName": "evaluation-set-default.json",
+  "id": "f1fd9b37-2eb3-4aca-9eb9-5ae1b104c6d9",
+  "name": "Default Evaluation Set",
+  "batchSize": 10,
+  "evaluatorRefs": [
+    "47e174e1-916a-4dfe-9605-03344a5b743a"
+  ],
+  "evaluations": [
+    {
+      "id": "46366cbf-63cc-43d2-aac1-6d07475d3bdc",
+      "name": "Debug Run 13/12/2026, 15:59:50",
+      "inputs": {
+        "student_name": "hritika",
+        "student_email": "hritika@gmail.com",
+        "company": "CloudNova",
+        "role": "Business Analyst",
+        "location": "Hyderabad",
+        "skills_required": "Unity;Unreal Engine;C#;ARCore;ARKit",
+        "nice_to_have": "Keras;ONNX;LLM Fine-tuning",
+        "jd_text": "CloudNova is looking for a Business Analyst in Hyderabad. Required skills: Unity;Unreal Engine;C#;ARCore;ARKit. Nice to have: Keras;ONNX;LLM Fine-tuning. Minimum CGPA requirement: 8.7. Experience: 1-1 years. CTC range: 6-31 LPA."
+      },
+      "expectedOutput": {
+        "questions": [
+          "Describe a time you translated an ambiguous business need into clear requirements for a project team.",
+          "Tell me about a time you had to communicate complex project information to stakeholders with different levels of technical knowledge.",
+          "Give an example of how you collaborated with cross-functional teammates to deliver a shared outcome.",
+          "Describe a situation where stakeholders had competing priorities; how did you align them on a path forward?",
+          "Tell me about a time you identified the root cause of a problem using incomplete or conflicting information.",
+          "Describe a time a project requirement changed late in the process. How did you adapt and communicate the impact?",
+          "Give an example of a disagreement with a colleague or stakeholder and how you resolved it constructively.",
+          "Tell me about a period when you were managing multiple deliverables with tight timelines. How did you prioritize your work?",
+          "Describe a time you took ownership of an issue that was not clearly assigned to anyone.",
+          "Tell me about a time you protected customer or business interests by raising an ethical concern or challenging a decision."
+        ]
+      },
+      "expectedAgentBehavior": "",
+      "simulationInstructions": "",
+      "simulateInput": false,
+      "inputGenerationInstructions": "",
+      "simulateTools": false,
+      "evalSetId": "f1fd9b37-2eb3-4aca-9eb9-5ae1b104c6d9",
+      "createdAt": "2026-12-13T10:29:50.805Z",
+      "updatedAt": "2026-12-13T10:29:50.805Z",
+      "source": "firstSuccessfulRun"
+    }
+  ],
+  "modelSettings": [],
+  "createdAt": "2026-12-13T10:22:18.702Z",
+  "updatedAt": "2026-12-13T10:29:50.805Z",
+  "agentMemoryEnabled": false,
+  "agentMemorySettings": [],
+  "lineByLineEvaluation": false
+}

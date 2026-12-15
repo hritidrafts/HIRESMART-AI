@@ -1,0 +1,74 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "/content/agent.json",
+      "uniqueId": "79c67b05-f4e5-4d48-a8f9-60476c9d78d8",
+      "type": "agent",
+      "input": {
+        "type": "object",
+        "properties": {
+          "student_name": {
+            "type": "string",
+            "description": "Student name supplied by the caller. Use for input completeness only; do not personalize or infer technical ability from the name."
+          },
+          "student_email": {
+            "type": "string",
+            "description": "Student email supplied by the caller. Use for input completeness only; do not include it in questions or infer technical ability from it."
+          },
+          "company": {
+            "type": "string",
+            "description": "Target company name from the job details. Use only as role context when relevant; do not ask company-policy or culture questions."
+          },
+          "role": {
+            "type": "string",
+            "description": "Target job role or title from the job details. Use it to tailor the technical questions."
+          },
+          "location": {
+            "type": "string",
+            "description": "Job location from the job details. Use as context only; do not generate location or relocation questions."
+          },
+          "skills_required": {
+            "type": "string",
+            "description": "Semicolon-separated technical skills required for the role. Split on semicolons before using the skills."
+          },
+          "nice_to_have": {
+            "type": "string",
+            "description": "Semicolon-separated optional technical skills. Split on semicolons and use only when useful for tailoring questions after required skills."
+          },
+          "jd_text": {
+            "type": "string",
+            "description": "Job-description text. Use only its technical responsibilities, technologies, systems, and engineering expectations."
+          }
+        },
+        "required": [
+          "student_name",
+          "student_email",
+          "company",
+          "role",
+          "location",
+          "skills_required",
+          "nice_to_have",
+          "jd_text"
+        ]
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "questions": {
+            "type": "array",
+            "description": "Exactly 10 concise, realistic technical interview questions tailored to the supplied role, required skills, optional skills, and technical job-description text.",
+            "items": {
+              "type": "string",
+              "description": "One concise technical interview question. Each item must be a question and must not include an answer, explanation, numbering, or markdown."
+            }
+          }
+        },
+        "required": [
+          "questions"
+        ]
+      }
+    }
+  ]
+}

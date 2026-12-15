@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "99637e3c-e6f7-466b-ad82-0ad009829da8",
+      "type": "Process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "student_name": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "company": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          },
+          "match_percentage": {
+            "type": "string"
+          },
+          "skills_required": {
+            "type": "string"
+          },
+          "nice_to_have": {
+            "type": "string"
+          },
+          "min_cgpa": {
+            "type": "string"
+          },
+          "experience_required": {
+            "type": "string"
+          },
+          "ctc_range_lpa": {
+            "type": "string"
+          },
+          "TechSkills_Output": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Array of technical interview questions generated for the matched job role.",
+            "x-default-expression": "new System.String() {  }"
+          },
+          "SoftSkills_output": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Array of soft skill interview questions generated for the matched job role.",
+            "x-default-expression": "new System.String() {  }"
+          }
+        },
+        "required": [
+          "TechSkills_Output",
+          "SoftSkills_output"
+        ]
+      },
+      "output": null
+    }
+  ]
+}

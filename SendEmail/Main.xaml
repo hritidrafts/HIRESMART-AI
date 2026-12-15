@@ -1,0 +1,156 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" this:Main.TechSkills_Output="[new System.String() {  }]" this:Main.SoftSkills_output="[new System.String() {  }]"
+ xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities"
+ xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+ xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib"
+ xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation"
+ xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation"
+ xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib"
+ xmlns:this="clr-namespace:"
+ xmlns:uga="clr-namespace:UiPath.GSuite.Activities;assembly=UiPath.GSuite.Activities"
+ xmlns:ugage="clr-namespace:UiPath.GSuite.Activities.Gmail.Enums;assembly=UiPath.GSuite.Activities"
+ xmlns:ui="http://schemas.uipath.com/workflow/activities"
+ xmlns:upr="clr-namespace:UiPath.Platform.ResourceHandling;assembly=UiPath.Platform"
+ xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.GSuite.Activities"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="student_name" Type="InArgument(x:String)" />
+    <x:Property Name="role" Type="InArgument(x:String)" />
+    <x:Property Name="company" Type="InArgument(x:String)" />
+    <x:Property Name="location" Type="InArgument(x:String)" />
+    <x:Property Name="match_percentage" Type="InArgument(x:String)" />
+    <x:Property Name="skills_required" Type="InArgument(x:String)" />
+    <x:Property Name="nice_to_have" Type="InArgument(x:String)" />
+    <x:Property Name="min_cgpa" Type="InArgument(x:String)" />
+    <x:Property Name="experience_required" Type="InArgument(x:String)" />
+    <x:Property Name="ctc_range_lpa" Type="InArgument(x:String)" />
+    <x:Property sap2010:Annotation.AnnotationText="Array of technical interview questions generated for the matched job role." Name="TechSkills_Output" Type="InArgument(s:String[])">
+      <x:Property.Attributes>
+        <RequiredArgumentAttribute />
+      </x:Property.Attributes>
+    </x:Property>
+    <x:Property sap2010:Annotation.AnnotationText="Array of soft skill interview questions generated for the matched job role." Name="SoftSkills_output" Type="InArgument(s:String[])">
+      <x:Property.Attributes>
+        <RequiredArgumentAttribute />
+      </x:Property.Attributes>
+    </x:Property>
+  </x:Members>
+  <this:Main.student_name>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.student_name>
+  <this:Main.role>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.role>
+  <this:Main.company>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.company>
+  <this:Main.location>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.location>
+  <this:Main.match_percentage>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.match_percentage>
+  <this:Main.skills_required>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.skills_required>
+  <this:Main.nice_to_have>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.nice_to_have>
+  <this:Main.min_cgpa>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.min_cgpa>
+  <this:Main.experience_required>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.experience_required>
+  <this:Main.ctc_range_lpa>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.ctc_range_lpa>
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="24">
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>UiPath.GSuite.Activities.Gmail.Enums</x:String>
+      <x:String>System</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.GSuite.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>Newtonsoft.Json</x:String>
+      <x:String>Newtonsoft.Json.Linq</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="17">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>Newtonsoft.Json</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime</AssemblyReference>
+      <AssemblyReference>netstandard</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap:VirtualizedContainerService.HintSize="356,732" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="upr:ILocalResource" Name="TechnicalSkills" />
+      <Variable x:TypeArguments="upr:ILocalResource" Name="SoftSkills" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:ManualTrigger Result="{x:Null}" DisplayName="Manual Trigger" sap2010:WorkflowViewState.IdRef="ManualTrigger_1" />
+    <ui:CreateFile Path="{x:Null}" PathResource="{x:Null}" DisplayName="Create File" sap2010:WorkflowViewState.IdRef="CreateFile_1" Name="Techincalskills.txt" Output="[TechnicalSkills]" />
+    <ui:WriteTextFile FileName="{x:Null}" DisplayName="Write Text File" File="[TechnicalSkills]" sap2010:WorkflowViewState.IdRef="WriteTextFile_1" Output="[TechnicalSkills]" Text="[string.Join(Environment.NewLine, TechSkills_Output)]" />
+    <ui:CreateFile Path="{x:Null}" PathResource="{x:Null}" DisplayName="Create File 1" sap2010:WorkflowViewState.IdRef="CreateFile_2" Name="SoftSkills.txt" Output="[SoftSkills]" />
+    <ui:WriteTextFile FileName="{x:Null}" DisplayName="Write Text File 1" File="[SoftSkills]" sap2010:WorkflowViewState.IdRef="WriteTextFile_2" Output="[SoftSkills]" Text="[string.Join(Environment.NewLine,SoftSkills_output)]" />
+    <uga:SendEmailConnections ArgumentAttachmentPaths="{x:Null}" AttachmentPaths="{x:Null}" Attachments="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ReplyTo="{x:Null}" SingleAttachment="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="Builder" AuthScopesInvalid="False" Body="[string.Format(&quot;&lt;p&gt;Hi&amp;nbsp;{0} &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Congratulations ✨- based on your skills, we've matched you to a great&lt;/p&gt;&lt;p&gt;opportunity:&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;  &lt;/p&gt;&lt;p&gt;                                                                                              📌Role:&amp;nbsp;{1}&amp;nbsp;&lt;/p&gt;&lt;p&gt;Company:&amp;nbsp; {2}&lt;/p&gt;&lt;p&gt;Location:{3} &lt;/p&gt;&lt;p&gt;Match Pergentage: {4}&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;📌Job Details&lt;/p&gt;&lt;p&gt;Required Skills: {5}&lt;/p&gt;&lt;p&gt;Nice to Have: {6}&lt;/p&gt;&lt;p&gt;Minimum CGPA: {7}&lt;/p&gt;&lt;p&gt;Experience Required: {8}&lt;/p&gt;&lt;p&gt;CTC Range: {9} LPA&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Please find attached SoftSkills and Technical skills question which you must&lt;/p&gt;&lt;p&gt;prepare for the interview&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Good Luck&lt;/p&gt;&lt;p&gt;HireSmart AI&lt;/p&gt;&quot;, student_name, role, company, location, match_percentage, skills_required, nice_to_have, min_cgpa, experience_required, ctc_range_lpa)]" ConnectionId="7d83da44-1e2e-43ef-ada9-686ce2263918" DisplayName="Send Email" sap2010:WorkflowViewState.IdRef="SendEmailConnections_1" Importance="Normal" InputType="HTML" SaveAsDraft="False" Subject="HireSmart AI" To="[New String(){&quot;hritikasapui@gmail.com&quot;}]" UseConnectionService="True">
+      <uga:SendEmailConnections.ArgumentAttachments>
+        <scg:List x:TypeArguments="InArgument(upr:IResource)" Capacity="4">
+          <InArgument x:TypeArguments="upr:IResource">[SoftSkills]</InArgument>
+          <InArgument x:TypeArguments="upr:IResource">[TechnicalSkills]</InArgument>
+        </scg:List>
+      </uga:SendEmailConnections.ArgumentAttachments>
+      <uga:SendEmailConnections.AttachmentsBackup>
+        <usau:BackupSlot x:TypeArguments="ugage:AttachmentInputMode" StoredValue="Builder">
+          <usau:BackupSlot.BackupValues>
+            <scg:List x:TypeArguments="x:Object" x:Key="UseExisting" Capacity="1">
+              <InArgument x:TypeArguments="scg:IEnumerable(upr:IResource)" />
+            </scg:List>
+          </usau:BackupSlot.BackupValues>
+        </usau:BackupSlot>
+      </uga:SendEmailConnections.AttachmentsBackup>
+      <uga:SendEmailConnections.InputTypeBackup>
+        <usau:BackupSlot x:TypeArguments="ugage:BodyInputType" StoredValue="HTML">
+          <usau:BackupSlot.BackupValues>
+            <scg:Dictionary x:TypeArguments="ugage:BodyInputType, scg:List(x:Object)" />
+          </usau:BackupSlot.BackupValues>
+        </usau:BackupSlot>
+      </uga:SendEmailConnections.InputTypeBackup>
+    </uga:SendEmailConnections>
+  </Sequence>
+</Activity>

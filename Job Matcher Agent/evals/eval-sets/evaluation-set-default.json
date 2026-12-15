@@ -1,0 +1,48 @@
+{
+  "fileName": "evaluation-set-default.json",
+  "id": "0324d1fc-4f81-4bf2-b9eb-5e6a71413573",
+  "name": "Default Evaluation Set",
+  "batchSize": 10,
+  "evaluatorRefs": [
+    "5f45e3c1-9c87-4c9e-a7fa-9f752cf5a9fd"
+  ],
+  "evaluations": [
+    {
+      "id": "45b6f70d-ce7b-4305-be12-feb64e738a72",
+      "name": "Debug Run 13/12/2026, 13:05:32",
+      "inputs": {
+        "studentname": "Sample Student",
+        "email": "sample.student@example.com",
+        "skillset": "Python, SQL, JS, Excel"
+      },
+      "expectedOutput": {
+        "company": "QuantumSoft",
+        "role": "Frontend Developer",
+        "location": "Chennai",
+        "skills_required": "Power BI;Excel;SQL;Data Analysis;Snowflake",
+        "nice_to_have": "NodeJS;GraphQL;MongoDB",
+        "min_cgpa": "6.2",
+        "experience_required": "1-1 years",
+        "ctc_range_lpa": "7-26",
+        "typical_rounds": "Aptitude Test;Technical Interview;Managerial Round;HR Interview",
+        "jd_text": "QuantumSoft is looking for a Frontend Developer in Chennai. Required skills: Power BI;Excel;SQL;Data Analysis;Snowflake. Nice to have: NodeJS;GraphQL;MongoDB. Minimum CGPA requirement: 6.2. Experience: 1-1 years. CTC range: 7-26 LPA.",
+        "matching_percentage": "40%"
+      },
+      "expectedAgentBehavior": "",
+      "simulationInstructions": "",
+      "simulateInput": false,
+      "inputGenerationInstructions": "",
+      "simulateTools": false,
+      "evalSetId": "0324d1fc-4f81-4bf2-b9eb-5e6a71413573",
+      "createdAt": "2026-12-13T07:35:32.725Z",
+      "updatedAt": "2026-12-13T07:35:32.725Z",
+      "source": "firstSuccessfulRun"
+    }
+  ],
+  "modelSettings": [],
+  "createdAt": "2026-12-13T07:29:32.193Z",
+  "updatedAt": "2026-12-13T07:35:32.725Z",
+  "agentMemoryEnabled": false,
+  "agentMemorySettings": [],
+  "lineByLineEvaluation": false
+}

@@ -1,0 +1,29 @@
+{
+  "SolutionId": "e6344cdb-8abc-411d-3337-08df5786ac03",
+  "Projects": [
+    {
+      "ProjectId": "9a4857f2-618f-4bf1-b115-000607067823",
+      "ProjectRelativePath": "Job Matcher Agent/project.uiproj"
+    },
+    {
+      "ProjectId": "f802a69a-896f-4bf5-a5e8-22470bf73189",
+      "ProjectRelativePath": "SendEmail/project.uiproj"
+    },
+    {
+      "ProjectId": "33589703-b266-46b2-8446-2c17c856a102",
+      "ProjectRelativePath": "Approval Hub/project.uiproj"
+    },
+    {
+      "ProjectId": "0fa566af-8563-4b75-a1a0-4ec6ccf2ed2b",
+      "ProjectRelativePath": "BPMN/project.uiproj"
+    },
+    {
+      "ProjectId": "2b8d3d41-3666-4ed9-96a8-ebc6309251fa",
+      "ProjectRelativePath": "Soft Skill Agent/project.uiproj"
+    },
+    {
+      "ProjectId": "af296070-8f21-407b-b065-f3f4be4a1eca",
+      "ProjectRelativePath": "Technical Evaluator Agent/project.uiproj"
+    }
+  ]
+}

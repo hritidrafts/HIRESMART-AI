@@ -1,0 +1,45 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Technical Evaluator Agent",
+    "kind": "process",
+    "type": "agent",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "35cdcd22-d012-4f16-a953-7036570ea963",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Technical Evaluator Agent",
+        "kind": "package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Agent",
+      "name": "Technical Evaluator Agent",
+      "package": {
+        "key": "be041e72-2b4f-4e72-a73d-dcc9944f0f60"
+      },
+      "packageName": "HIRESMART.AI.agent.Technical.Evaluator.Agent",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Portable",
+      "agentMemory": false,
+      "isConversational": false,
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "tags": []
+    },
+    "locks": [],
+    "key": "571568d4-f5ee-49bf-81e9-1961e4aadee5",
+    "files": []
+  }
+}

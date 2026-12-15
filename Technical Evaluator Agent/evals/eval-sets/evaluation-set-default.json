@@ -1,0 +1,54 @@
+{
+  "fileName": "evaluation-set-default.json",
+  "id": "bf4122f9-0814-4508-91ae-417abf5ac4b6",
+  "name": "Default Evaluation Set",
+  "batchSize": 10,
+  "evaluatorRefs": [
+    "68471301-05a2-4f22-b184-aa2a2ac2bfa3"
+  ],
+  "evaluations": [
+    {
+      "id": "5b1e81e6-e081-455d-9ec6-48cee4df8693",
+      "name": "Debug Run 13/12/2026, 15:38:53",
+      "inputs": {
+        "student_name": "Sample Student",
+        "student_email": "sample.student@example.com",
+        "company": "HireSmart AI",
+        "role": "Software Engineer",
+        "location": "Bengaluru",
+        "skills_required": "Python;SQL;REST APIs;Git",
+        "nice_to_have": "Docker;AWS",
+        "jd_text": "Build and maintain backend services using Python and REST APIs. Design SQL queries and data models, debug production issues, write unit tests, review code, and collaborate on scalable service architecture. Experience with Docker and AWS is beneficial."
+      },
+      "expectedOutput": {
+        "questions": [
+          "How would you structure a Python REST API service to keep routing, business logic, and data access maintainable?",
+          "How do you design a REST endpoint for creating a resource, including validation and appropriate HTTP status codes?",
+          "What techniques would you use to diagnose and fix a production issue in a Python backend service?",
+          "How would you write an SQL query to efficiently retrieve records across related tables, and how would you evaluate its performance?",
+          "What factors guide your choice of primary keys, relationships, and indexes when designing a SQL data model?",
+          "How would you prevent SQL injection when accessing a database from Python?",
+          "What unit tests would you write for a Python REST API endpoint that interacts with a database?",
+          "During a code review of a Python backend change, what correctness, reliability, and maintainability concerns would you check?",
+          "How would you use Git to resolve a merge conflict while preserving the intended changes from both branches?",
+          "How would Docker and AWS support deployment and operation of a scalable Python REST service?"
+        ]
+      },
+      "expectedAgentBehavior": "",
+      "simulationInstructions": "",
+      "simulateInput": false,
+      "inputGenerationInstructions": "",
+      "simulateTools": false,
+      "evalSetId": "bf4122f9-0814-4508-91ae-417abf5ac4b6",
+      "createdAt": "2026-12-13T10:08:53.048Z",
+      "updatedAt": "2026-12-13T10:08:53.048Z",
+      "source": "firstSuccessfulRun"
+    }
+  ],
+  "modelSettings": [],
+  "createdAt": "2026-12-13T09:59:33.722Z",
+  "updatedAt": "2026-12-13T10:08:53.048Z",
+  "agentMemoryEnabled": false,
+  "agentMemorySettings": [],
+  "lineByLineEvaluation": false
+}

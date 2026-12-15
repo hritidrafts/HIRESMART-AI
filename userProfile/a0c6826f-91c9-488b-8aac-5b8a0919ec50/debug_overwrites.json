@@ -1,0 +1,49 @@
+{
+  "docVersion": "1.0.0",
+  "tenants": [
+    {
+      "tenantKey": "62f6cb24-957c-4f7e-89ad-bd01cc251ca8",
+      "resources": [
+        {
+          "solutionResourceKey": "06d8ab2e-4d94-4e3f-b8d3-08df5792be03",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "06d8ab2e-4d94-4e3f-b8d3-08df5792be03",
+            "resourceName": "HireSmartJobIndex",
+            "folderKey": "1c054003-1ab3-4475-bf4b-acc1e076f17d",
+            "folderFullyQualifiedName": "Shared",
+            "folderPath": "1c054003-1ab3-4475-bf4b-acc1e076f17d",
+            "type": "Reference",
+            "kind": "index"
+          }
+        },
+        {
+          "solutionResourceKey": "54f0ba32-8b23-4c1a-8506-db1b40250d45",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "54f0ba32-8b23-4c1a-8506-db1b40250d45",
+            "resourceName": "HireSmartJobRepository",
+            "folderKey": "1c054003-1ab3-4475-bf4b-acc1e076f17d",
+            "folderFullyQualifiedName": "Shared",
+            "folderPath": "1c054003-1ab3-4475-bf4b-acc1e076f17d",
+            "type": "Reference",
+            "kind": "bucket"
+          }
+        },
+        {
+          "solutionResourceKey": "7d83da44-1e2e-43ef-ada9-686ce2263918",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "7d83da44-1e2e-43ef-ada9-686ce2263918",
+            "resourceName": "hritikasapui@gmail.com",
+            "folderKey": "cfa70083-5628-472a-89ee-56dd990f9dba",
+            "folderFullyQualifiedName": "hritikasapui@gmail.com\u0027s workspace",
+            "folderPath": "8325efd7-f096-4490-95a7-1df464141cee.cfa70083-5628-472a-89ee-56dd990f9dba",
+            "type": "Reference",
+            "kind": "connection"
+          }
+        }
+      ]
+    }
+  ]
+}

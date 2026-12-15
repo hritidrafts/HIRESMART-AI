@@ -1,0 +1,24 @@
+{
+  "version": "3.0.0.0",
+  "bundleHash": "x7YTuu92Kra7YBbCpVypf9aFEm1VcKn1bznd0TGMAM",
+  "addedAssemblyNames": [],
+  "discardedAssemblyNames": [
+    "Apps.form.MainPage.Expressions.4HEJC4BM6qD1L6eNoIliRq3",
+    "Apps.form.MainPage.gX07tY3wg",
+    "Apps.action.gvANbMvxY3wg",
+    "Apps.form.JobOpportunityDetailsPage.Expressions.pUiID4n7LiH1pCMFV2heACa1",
+    "Apps.form.JobOpportunityDetailsPage.gDFywnv5Y3wg",
+    "Apps.form.JobOpportunityDetailsPage.g5Gc1of5Y3wg",
+    "Apps.form.SimpleApproval.Expressions.L43i83XPQyJ1186PD4L4JvU1",
+    "Apps.form.JobOpportunityDetailsPage.Expressions.G1x3R4Gtz9E1z9FvX3MChia3",
+    "Apps.form.SimpleApproval.g11bvKxY3wg"
+  ],
+  "discardedAssemblyReplacements": {
+    "Apps.form.MainPage.gX07tY3wg": "Apps.form.SimpleApproval.g11bvKxY3wg",
+    "Apps.action.gvANbMvxY3wg": "Apps.action.gNnAdWxY3wg",
+    "Apps.form.JobOpportunityDetailsPage.gDFywnv5Y3wg": "Apps.form.JobOpportunityDetailsPage.g5Gc1of5Y3wg",
+    "Apps.form.JobOpportunityDetailsPage.g5Gc1of5Y3wg": "Apps.form.JobOpportunityDetailsPage.gut96qP5Y3wg",
+    "Apps.form.SimpleApproval.g11bvKxY3wg": null
+  },
+  "assembliesJitInfo": {}
+}

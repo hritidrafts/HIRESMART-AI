@@ -1,0 +1,45 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Approval Hub",
+    "kind": "app",
+    "type": "workflow Action",
+    "apiVersion": "apps.uipath.com/v1",
+    "projectKey": "7fb48ce5-f1b0-4ab7-ad1e-7da4604d6a02",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Approval Hub",
+        "kind": "appVersion"
+      },
+      {
+        "name": "Approval Hub",
+        "kind": "process"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "Approval Hub",
+      "description": null,
+      "type": "workflow Action",
+      "version": null,
+      "appSystemName": null,
+      "appVersionRef": {
+        "key": "7ad34ffc-9d92-4d53-b38d-42e4390bc0a2"
+      },
+      "codeBehindProcess": {
+        "key": "09844d5d-7d08-4f0f-b9b7-586160b963ea"
+      },
+      "actionSchema": null,
+      "manualActivationActions": null
+    },
+    "locks": [],
+    "key": "52765d29-95aa-456f-b6b0-7acac279a3e3"
+  }
+}

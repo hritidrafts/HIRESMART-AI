@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:uipath="http://uipath.org/schema/bpmn" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="x-uipath-initial-diagram" targetNamespace="http://www.omg.org/spec/BPMN/20100524/MODEL" exporter="UiPath Studio Web (https://uipath.com)" exporterVersion="ec8d3fad">
+  <bpmn:process id="Process_1" name="Process" isExecutable="false">
+    <bpmn:extensionElements>
+      <uipath:variables version="v1">
+        <uipath:inputOutput id="error" name="Error" type="jsonSchema" elementId="Activity_LrufR6"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="company" name="company" type="string" elementId="Activity_LrufR6" />
+        <uipath:inputOutput id="role" name="role" type="string" elementId="Activity_LrufR6" />
+        <uipath:inputOutput id="location" name="location" type="string" elementId="Activity_LrufR6" />
+        <uipath:inputOutput id="skillsRequired" name="skills_required" type="string" elementId="Activity_LrufR6" />
+        <uipath:inputOutput id="niceToHave" name="nice_to_have" type="string" elementId="Activity_LrufR6" />
+        <uipath:inputOutput id="minCgpa" name="min_cgpa" type="string" elementId="Activity_LrufR6" />
+        <uipath:inputOutput id="experienceRequired" name="experience_required" type="string" elementId="Activity_LrufR6" />
+        <uipath:inputOutput id="ctcRangeLpa" name="ctc_range_lpa" type="string" elementId="Activity_LrufR6" />
+        <uipath:inputOutput id="typicalRounds" name="typical_rounds" type="string" elementId="Activity_LrufR6" />
+        <uipath:inputOutput id="jdText" name="jd_text" type="string" elementId="Activity_LrufR6" />
+        <uipath:inputOutput id="matchingPercentage" name="matching_percentage" type="string" elementId="Activity_LrufR6" />
+        <uipath:inputOutput id="error2" name="Error" type="jsonSchema" elementId="Activity_iuUC3B"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="action" name="Action" type="string" elementId="Activity_iuUC3B" />
+        <uipath:inputOutput id="hitlTask" name="hitlTask" type="jsonSchema" elementId="Activity_iuUC3B"><![CDATA[{"type":"object","displayName":"All Task Properties","properties":{"Id":{"type":"integer","description":"Task identifier"},"Key":{"type":"string","description":"Unique task identifier (UUID)"},"Title":{"type":"string","description":"Task title"},"Status":{"type":"string","description":"Task status: Unassigned, Pending, or Completed"},"Action":{"type":"string","description":"Action taken on the task"},"ActionLabel":{"type":"string","description":"Action display label"},"Priority":{"type":"string","description":"Task priority: Low, Medium, High, or Critical"},"Type":{"type":"string","description":"Task type (e.g. FormTask, AppTask, QuickFormTask)"},"Data":{"type":"object","description":"Task form field values"},"CompletedByUser":{"type":"object","description":"User who completed the task","properties":{"Id":{"type":"integer"},"Name":{"type":"string"},"Surname":{"type":"string"},"UserName":{"type":"string"},"EmailAddress":{"type":"string"},"DisplayName":{"type":"string"},"Type":{"type":"string","description":"User, Robot, DirectoryUser, DirectoryGroup, DirectoryRobot, or DirectoryExternalApplication"},"AuthenticationSource":{"type":"string"}}},"AssignedToUser":{"type":"object","description":"User currently assigned to the task","properties":{"Id":{"type":"integer"},"Name":{"type":"string"},"Surname":{"type":"string"},"UserName":{"type":"string"},"EmailAddress":{"type":"string"},"DisplayName":{"type":"string"},"Type":{"type":"string","description":"User, Robot, DirectoryUser, DirectoryGroup, DirectoryRobot, or DirectoryExternalApplication"},"AuthenticationSource":{"type":"string"}}},"AssignedToUserId":{"type":"integer","description":"ID of the assigned user"},"TaskAssignmentCriteria":{"type":"string","description":"Assignment criteria: SingleUser, Workload, AllUsers, RoundRobin, or Hierarchy"},"TaskAssignees":{"type":"array","description":"List of users assigned to the task","items":{"type":"object","properties":{"Id":{"type":"integer"},"Name":{"type":"string"},"Surname":{"type":"string"},"UserName":{"type":"string"},"EmailAddress":{"type":"string"},"DisplayName":{"type":"string"},"Type":{"type":"string","description":"User, Robot, DirectoryUser, DirectoryGroup, DirectoryRobot, or DirectoryExternalApplication"},"AuthenticationSource":{"type":"string"}}}},"CompletionTime":{"type":"string","description":"Task completion timestamp"},"CreationTime":{"type":"string","description":"Task creation timestamp"},"LastModificationTime":{"type":"string","description":"Last modification timestamp"},"LastAssignedTime":{"type":"string","description":"Last assignment timestamp"},"OrganizationUnitId":{"type":"integer","description":"Folder/organization unit ID"},"OrganizationUnitFullyQualifiedName":{"type":"string","description":"Fully qualified folder name"},"ParentOperationId":{"type":"string","description":"Operation ID that created this task"},"CreatorJobKey":{"type":"string","description":"Key of the job that created this task (UUID)"},"ExternalTag":{"type":"string","description":"External system identifier"},"ProcessingTime":{"type":"integer","description":"Time spent in assigned state"},"WaitJobState":{"type":"string","description":"State of the waiting job"},"WaitJobKey":{"type":"string","description":"Key of the waiting job (UUID)"},"TaskSchemaKey":{"type":"string","description":"Schema key for QuickFormTask (UUID)"},"IsDeleted":{"type":"boolean"},"IsCurrentUserInAllUserAssignedGroup":{"type":"boolean"},"CreatorUserId":{"type":"integer","description":"ID of the user who created the task"},"LastModifierUserId":{"type":"integer","description":"ID of the last user to modify the task"},"DeleterUserId":{"type":"integer"},"DeletionTime":{"type":"string"},"Tags":{"type":"array","description":"Tags associated to the task","items":{"type":"object","properties":{"Name":{"type":"string"},"DisplayName":{"type":"string"},"Value":{"type":"string"},"DisplayValue":{"type":"string"}}}},"TaskDefinitionPropertiesId":{"type":"integer","description":"Task definition properties ID"},"AppTasksMetadata":{"type":"object","description":"App task metadata","properties":{"Id":{"type":"integer"},"AppId":{"type":"string","description":"Associated App ID"},"AppVersion":{"type":"integer","description":"Associated App version"},"AppProcessKey":{"type":"string","description":"App process key (UUID)"},"FolderKey":{"type":"string","description":"Folder key (UUID)"},"Runtime":{"type":"string","description":"Serverless or Unattended"},"AppType":{"type":"string","description":"Custom or Dynamic"},"CreationTime":{"type":"string"},"CreatorUserId":{"type":"integer"},"CreatorUserKey":{"type":"string","description":"Creator user key (UUID)"}}},"TaskSlaDetails":{"type":"array","description":"Task SLA details","items":{"type":"object","properties":{"ExpiryTime":{"type":"string","description":"SLA expiry timestamp"},"StartCriteria":{"type":"string","description":"TaskCreated, TaskAssigned, or TaskCompleted"},"EndCriteria":{"type":"string","description":"TaskCreated, TaskAssigned, or TaskCompleted"},"Status":{"type":"string","description":"OverdueLater, OverdueSoon, Overdue, or CompletedInTime"}}}},"TaskSource":{"type":"object","description":"Task source information","properties":{"SourceName":{"type":"string","description":"Agent, Workflow, Maestro, CaseManagement, or Default"},"SourceId":{"type":"string"},"JobId":{"type":"string"}}}},"$schema":"http://json-schema.org/draft-07/schema#"}]]></uipath:inputOutput>
+        <uipath:inputOutput id="error3" name="Error" type="jsonSchema" elementId="Activity_lcYU5E"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="questions" name="questions" type="jsonSchema" elementId="Activity_lcYU5E"><![CDATA[{"type":"array","description":"Exactly 10 concise, realistic technical interview questions tailored to the supplied role, required skills, optional skills, and technical job-description text.","items":{"type":"string","description":"One concise technical interview question. Each item must be a question and must not include an answer, explanation, numbering, or markdown."},"$schema":"http://json-schema.org/draft-07/schema#"}]]></uipath:inputOutput>
+        <uipath:inputOutput id="error4" name="Error" type="jsonSchema" elementId="Activity_nGS0Rn"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="questions2" name="questions" type="jsonSchema" elementId="Activity_nGS0Rn"><![CDATA[{"type":"array","description":"Exactly 10 concise, realistic behavioral or soft-skills interview questions tailored to the supplied role and job description.","items":{"type":"string","description":"One interviewer-ready behavioral question. It must not include an answer, explanation, numbering, or markdown."},"$schema":"http://json-schema.org/draft-07/schema#"}]]></uipath:inputOutput>
+        <uipath:inputOutput id="error5" name="Error" type="jsonSchema" elementId="Activity_BNtOoZ"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+      </uipath:variables>
+      <uipath:bindings version="v1">
+        <uipath:binding id="bCNN35XfD" name="folderPath" type="string" resource="process" resourceSubType="Agent" resourceKey="Job Matcher Agent" propertyAttribute="folderPath" />
+        <uipath:binding id="bzDuMLArI" name="name" type="string" default="Job Matcher Agent" resource="process" resourceSubType="Agent" resourceKey="Job Matcher Agent" propertyAttribute="name" />
+        <uipath:binding id="bv9MkUqH9" name="folderPath" type="string" resource="app" resourceKey="Approval Hub" propertyAttribute="folderPath" />
+        <uipath:binding id="bTD0uEQev" name="name" type="string" default="Approval Hub" resource="app" resourceKey="Approval Hub" propertyAttribute="name" />
+        <uipath:binding id="bhMJFk8ys" name="folderPath" type="string" resource="process" resourceSubType="Agent" resourceKey="Technical Evaluator Agent" propertyAttribute="folderPath" />
+        <uipath:binding id="b0TyP5wsB" name="name" type="string" default="Technical Evaluator Agent" resource="process" resourceSubType="Agent" resourceKey="Technical Evaluator Agent" propertyAttribute="name" />
+        <uipath:binding id="bS3cv1K4U" name="folderPath" type="string" resource="process" resourceSubType="Agent" resourceKey="Soft Skill Agent" propertyAttribute="folderPath" />
+        <uipath:binding id="b5qgQPhAT" name="name" type="string" default="Soft Skill Agent" resource="process" resourceSubType="Agent" resourceKey="Soft Skill Agent" propertyAttribute="name" />
+        <uipath:binding id="brDKBVGd1" name="folderPath" type="string" resource="process" resourceKey="SendEmail" propertyAttribute="folderPath" />
+        <uipath:binding id="br7CNgZBI" name="name" type="string" default="SendEmail" resource="process" resourceKey="SendEmail" propertyAttribute="name" />
+      </uipath:bindings>
+      <uipath:migrationVersion version="23" />
+      <uipath:intsvcActivityConfig version="v2" />
+    </bpmn:extensionElements>
+    <bpmn:startEvent id="Event_start" name="Start event">
+      <bpmn:extensionElements>
+        <uipath:entryPointId value="87ba764f-04ac-4d17-93c6-96fc9194fc6d" />
+      </bpmn:extensionElements>
+      <bpmn:outgoing>edge_RMrpDw</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:serviceTask id="Activity_LrufR6" name="Job Matcher Agent">
+      <bpmn:extensionElements>
+        <uipath:tags>
+          <uipath:tag key="caseTaskType">agent</uipath:tag>
+        </uipath:tags>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartAgentJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bzDuMLArI" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bCNN35XfD" />
+            <uipath:input name="_label" type="string" value="Job Matcher Agent" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"studentname":{"type":"string"},"email":{"type":"string"},"skillset":{"type":"string"}},"required":["studentname","email","skillset"]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="JobArguments" type="json" target="bodyField"><![CDATA[{"studentname":"Hritika","email":"hritikasapui@gmail.com","skillset":"Python,Machine Learning,PyTorch,TensorFlow"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error" />
+          <uipath:output name="company" type="string" description="Company from the selected repository job, or empty string if unavailable." source="=company" var="company" />
+          <uipath:output name="role" type="string" description="Selected job title or role from the repository, or empty string if unavailable." source="=role" var="role" />
+          <uipath:output name="location" type="string" description="Location from the selected repository job, or empty string if unavailable." source="=location" var="location" />
+          <uipath:output name="skills_required" type="string" description="Required skills from the selected repository job." source="=skills_required" var="skillsRequired" />
+          <uipath:output name="nice_to_have" type="string" description="Optional skills from the selected repository job, or empty string if unavailable." source="=nice_to_have" var="niceToHave" />
+          <uipath:output name="min_cgpa" type="string" description="Minimum CGPA from the selected repository job, or empty string if unavailable." source="=min_cgpa" var="minCgpa" />
+          <uipath:output name="experience_required" type="string" description="Experience requirement from the selected repository job, or empty string if unavailable." source="=experience_required" var="experienceRequired" />
+          <uipath:output name="ctc_range_lpa" type="string" description="CTC range in LPA from the selected repository job, or empty string if unavailable." source="=ctc_range_lpa" var="ctcRangeLpa" />
+          <uipath:output name="typical_rounds" type="string" description="Typical interview rounds from the selected repository job, or empty string if unavailable." source="=typical_rounds" var="typicalRounds" />
+          <uipath:output name="jd_text" type="string" description="Description text from the selected repository job, without invented additions." source="=jd_text" var="jdText" />
+          <uipath:output name="matching_percentage" type="string" description="Required-skill match percentage formatted as a string such as 75%." source="=matching_percentage" var="matchingPercentage" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_RMrpDw</bpmn:incoming>
+      <bpmn:outgoing>edge_ryN8jc</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:task id="Activity_iuUC3B" name="Approval Hub">
+      <bpmn:extensionElements>
+        <uipath:tags>
+          <uipath:tag key="caseTaskType">action</uipath:tag>
+        </uipath:tags>
+        <uipath:activity version="v1">
+          <uipath:type value="Actions.HITL" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bTD0uEQev" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bv9MkUqH9" />
+            <uipath:input name="_label" type="string" value="Approval Hub" />
+            <uipath:input name="taskTitle" type="string" value="Approval Hub" required="true" />
+            <uipath:input name="assignmentCriteria" type="string" value="SingleUser" />
+            <uipath:input name="recipient" type="json" />
+            <uipath:input name="customAssignees" type="string" />
+            <uipath:input name="priority" type="string" value="Medium" />
+            <uipath:input name="labels" type="string" />
+            <uipath:input name="actionCatalogName" type="string" />
+            <uipath:input name="actionCatalogFolderPath" type="string" />
+            <uipath:input name="enableActionableNotifications" type="boolean" value="false" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"Company":{"type":"string"},"Role":{"type":"string"},"Location":{"type":"string"},"SkillsRequired":{"type":"string"},"NiceToHave":{"type":"string"},"MinCgpa":{"type":"string"},"ExperienceRequired":{"type":"string"},"JdText":{"type":"string"},"MatchingPercentage":{"type":"string"}},"required":[]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="HitlTaskArguments" type="json" target="bodyField"><![CDATA[{"Company":"=js:vars.company","Role":"=js:vars.role","Location":"=js:vars.location","SkillsRequired":"=js:vars.skillsRequired","NiceToHave":"=js:vars.niceToHave","MinCgpa":"=js:vars.minCgpa","ExperienceRequired":"=js:vars.experienceRequired","JdText":"=js:vars.jdText","MatchingPercentage":"=js:vars.matchingPercentage"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error2" />
+          <uipath:output name="Action" type="string" source="=Action" var="action" options="[{&#34;value&#34;:&#34;Accept&#34;,&#34;label&#34;:&#34;Accept&#34;},{&#34;value&#34;:&#34;Reject&#34;,&#34;label&#34;:&#34;Reject&#34;}]" />
+          <uipath:output name="hitlTask" type="jsonSchema" source="=hitlTask" var="hitlTask" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_ryN8jc</bpmn:incoming>
+      <bpmn:outgoing>edge_PAgal8</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="Event_poWCks">
+      <bpmn:incoming>edge_LqvQq7</bpmn:incoming>
+      <bpmn:incoming>edge_GZL8X1</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:exclusiveGateway id="Gateway_2sGNm9">
+      <bpmn:incoming>edge_PAgal8</bpmn:incoming>
+      <bpmn:outgoing>edge_WyRkgi</bpmn:outgoing>
+      <bpmn:outgoing>edge_GZL8X1</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:serviceTask id="Activity_lcYU5E" name="Technical Evaluator">
+      <bpmn:extensionElements>
+        <uipath:tags>
+          <uipath:tag key="caseTaskType">agent</uipath:tag>
+        </uipath:tags>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartAgentJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.b0TyP5wsB" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bhMJFk8ys" />
+            <uipath:input name="_label" type="string" value="Technical Evaluator Agent" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"student_name":{"type":"string"},"student_email":{"type":"string"},"company":{"type":"string"},"role":{"type":"string"},"location":{"type":"string"},"skills_required":{"type":"string"},"nice_to_have":{"type":"string"},"jd_text":{"type":"string"}},"required":["student_name","student_email","company","role","location","skills_required","nice_to_have","jd_text"]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="JobArguments" type="json" target="bodyField"><![CDATA[{"student_name":"Hritika","student_email":"hritikasapui@gmail.com","company":"=js:vars.company","role":"=js:vars.role","location":"=js:vars.location","skills_required":"=js:vars.skillsRequired","nice_to_have":"=js:vars.niceToHave","jd_text":"=js:vars.jdText"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error3" />
+          <uipath:output name="questions" type="jsonSchema" subType="string" source="=questions" var="questions" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_WyRkgi</bpmn:incoming>
+      <bpmn:outgoing>edge_8cAZYq</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Activity_nGS0Rn" name="SoftSkill Evaluator">
+      <bpmn:extensionElements>
+        <uipath:tags>
+          <uipath:tag key="caseTaskType">agent</uipath:tag>
+        </uipath:tags>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartAgentJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.b5qgQPhAT" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bS3cv1K4U" />
+            <uipath:input name="_label" type="string" value="Soft Skill Agent" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"student_name":{"type":"string"},"student_email":{"type":"string"},"company":{"type":"string"},"role":{"type":"string"},"location":{"type":"string"},"skills_required":{"type":"string"},"nice_to_have":{"type":"string"},"jd_text":{"type":"string"}},"required":["student_name","student_email","company","role","location","skills_required","nice_to_have","jd_text"]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="JobArguments" type="json" target="bodyField"><![CDATA[{"student_name":"Hritika","student_email":"hritikasapui@gmail.com","company":"=js:vars.company","role":"=js:vars.role","location":"=js:vars.location","skills_required":"=js:vars.skillsRequired","nice_to_have":"=js:vars.niceToHave","jd_text":"=js:vars.jdText"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error4" />
+          <uipath:output name="questions" type="jsonSchema" subType="string" source="=questions" var="questions2" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_8cAZYq</bpmn:incoming>
+      <bpmn:outgoing>edge_uAjTPy</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Activity_BNtOoZ" name="Send Email">
+      <bpmn:extensionElements>
+        <uipath:tags>
+          <uipath:tag key="caseTaskType">rpa</uipath:tag>
+        </uipath:tags>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.br7CNgZBI" />
+            <uipath:input name="folderPath" type="string" value="=bindings.brDKBVGd1" />
+            <uipath:input name="_label" type="string" value="SendEmail" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"student_name":{"type":"string"},"role":{"type":"string"},"company":{"type":"string"},"location":{"type":"string"},"match_percentage":{"type":"string"},"skills_required":{"type":"string"},"nice_to_have":{"type":"string"},"min_cgpa":{"type":"string"},"experience_required":{"type":"string"},"ctc_range_lpa":{"type":"string"},"TechSkills_Output":{"type":"array","items":{"type":"string"}},"SoftSkills_output":{"type":"array","items":{"type":"string"}}},"required":["TechSkills_Output","SoftSkills_output"]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="JobArguments" type="json" target="bodyField"><![CDATA[{"student_name":"Hritika","role":"=js:vars.role","company":"=js:vars.company","location":"=js:vars.location","match_percentage":"=js:vars.matchingPercentage","skills_required":"=js:vars.skillsRequired","nice_to_have":"=js:vars.niceToHave","min_cgpa":"=js:vars.minCgpa","experience_required":"=js:vars.experienceRequired","ctc_range_lpa":"=js:vars.ctcRangeLpa","TechSkills_Output":"=js:vars.questions","SoftSkills_output":"=js:vars.questions2"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error5" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_uAjTPy</bpmn:incoming>
+      <bpmn:outgoing>edge_LqvQq7</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:sequenceFlow id="edge_RMrpDw" sourceRef="Event_start" targetRef="Activity_LrufR6" />
+    <bpmn:sequenceFlow id="edge_ryN8jc" sourceRef="Activity_LrufR6" targetRef="Activity_iuUC3B" />
+    <bpmn:sequenceFlow id="edge_LqvQq7" sourceRef="Activity_BNtOoZ" targetRef="Event_poWCks" />
+    <bpmn:sequenceFlow id="edge_PAgal8" sourceRef="Activity_iuUC3B" targetRef="Gateway_2sGNm9" />
+    <bpmn:sequenceFlow id="edge_WyRkgi" sourceRef="Gateway_2sGNm9" targetRef="Activity_lcYU5E">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">=vars.action == "Accept"</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="edge_GZL8X1" sourceRef="Gateway_2sGNm9" targetRef="Event_poWCks">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">=vars.action == "Reject"</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="edge_8cAZYq" sourceRef="Activity_lcYU5E" targetRef="Activity_nGS0Rn" />
+    <bpmn:sequenceFlow id="edge_uAjTPy" sourceRef="Activity_nGS0Rn" targetRef="Activity_BNtOoZ" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="S_Event_start" bpmnElement="Event_start">
+        <dc:Bounds x="174" y="174" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="174" y="215" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_RMrpDw" bpmnElement="edge_RMrpDw">
+        <di:waypoint x="210" y="192" />
+        <di:waypoint x="270" y="192" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="S_Activity_LrufR6" bpmnElement="Activity_LrufR6">
+        <dc:Bounds x="270" y="152" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="270" y="237" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_ryN8jc" bpmnElement="edge_ryN8jc">
+        <di:waypoint x="370" y="192" />
+        <di:waypoint x="446" y="192" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_LqvQq7" bpmnElement="edge_LqvQq7">
+        <di:waypoint x="1170" y="208" />
+        <di:waypoint x="1256" y="208" />
+        <di:waypoint x="1256" y="224" />
+        <di:waypoint x="1342" y="224" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="S_Activity_iuUC3B" bpmnElement="Activity_iuUC3B">
+        <dc:Bounds x="446" y="152" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="446" y="237" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Event_poWCks" bpmnElement="Event_poWCks">
+        <dc:Bounds x="1342" y="206" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1342" y="247" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_PAgal8" bpmnElement="edge_PAgal8">
+        <di:waypoint x="546" y="192" />
+        <di:waypoint x="599" y="192" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_WyRkgi" bpmnElement="edge_WyRkgi">
+        <di:waypoint x="649" y="192" />
+        <di:waypoint x="675.5" y="192" />
+        <di:waypoint x="675.5" y="208" />
+        <di:waypoint x="702" y="208" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="S_Gateway_2sGNm9" bpmnElement="Gateway_2sGNm9">
+        <dc:Bounds x="599" y="167" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="599" y="222" width="50" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_GZL8X1" bpmnElement="edge_GZL8X1">
+        <di:waypoint x="624" y="167" />
+        <di:waypoint x="624" y="147" />
+        <di:waypoint x="1360" y="147" />
+        <di:waypoint x="1360" y="206" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="S_Activity_lcYU5E" bpmnElement="Activity_lcYU5E">
+        <dc:Bounds x="702" y="168" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="702" y="253" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_8cAZYq" bpmnElement="edge_8cAZYq">
+        <di:waypoint x="802" y="208" />
+        <di:waypoint x="862" y="208" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="S_Activity_nGS0Rn" bpmnElement="Activity_nGS0Rn">
+        <dc:Bounds x="862" y="168" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="862" y="253" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_uAjTPy" bpmnElement="edge_uAjTPy">
+        <di:waypoint x="962" y="208" />
+        <di:waypoint x="1070" y="208" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="S_Activity_BNtOoZ" bpmnElement="Activity_BNtOoZ">
+        <dc:Bounds x="1070" y="168" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1070" y="253" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

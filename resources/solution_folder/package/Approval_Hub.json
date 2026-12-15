@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Approval Hub",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "7fb48ce5-f1b0-4ab7-ad1e-7da4604d6a02",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Approval Hub",
+      "description": null
+    },
+    "locks": [],
+    "key": "d099224b-f66b-40f6-9a52-541ef508e15f"
+  }
+}

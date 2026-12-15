@@ -1,0 +1,10 @@
+{
+  "ProjectType": "WebApp",
+  "WebAppSettings": {
+    "AppId": "IDc279d604a2bc4d638b68c9886824d127",
+    "IsCoreProject": true
+  },
+  "Name": "Approval Hub",
+  "Description": null,
+  "MainFile": "Main.xaml"
+}

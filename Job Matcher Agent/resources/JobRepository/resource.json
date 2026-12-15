@@ -1,0 +1,25 @@
+{
+  "$resourceType": "context",
+  "id": "6b1e497b-0676-4595-9faa-0000497b67cf",
+  "referenceKey": null,
+  "name": "JobRepository",
+  "description": "HireSmart AI job repository. Search this context for indexed job records before selecting a match.",
+  "contextType": "index",
+  "folderPath": "Shared",
+  "indexName": "HireSmartJobIndex",
+  "settings": {
+    "retrievalMode": "semantic",
+    "query": {
+      "variant": "dynamic",
+      "description": "Search for jobs relevant to the student's normalized skillset."
+    },
+    "folderPathPrefix": {
+      "variant": "static"
+    },
+    "fileExtension": {
+      "value": "All"
+    },
+    "threshold": 0,
+    "resultCount": 5
+  }
+}

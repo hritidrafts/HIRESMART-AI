@@ -1,0 +1,27 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "HireSmartJobRepository",
+    "kind": "bucket",
+    "type": "orchestratorBucket",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Orchestrator",
+      "name": "HireSmartJobRepository",
+      "description": "HireSmart AL job repository for the Job Matcher Agent",
+      "options": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "54f0ba32-8b23-4c1a-8506-db1b40250d45"
+  }
+}

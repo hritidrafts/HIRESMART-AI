@@ -1,0 +1,74 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "/content/agent.json",
+      "uniqueId": "29174234-c5de-4a58-8abc-03e0656de249",
+      "type": "agent",
+      "input": {
+        "type": "object",
+        "properties": {
+          "student_name": {
+            "type": "string",
+            "description": "Student name supplied by the caller. Use only for input context; do not infer protected or personal characteristics."
+          },
+          "student_email": {
+            "type": "string",
+            "description": "Student email supplied by the caller. Do not expose it, use it in questions, or infer personal characteristics from it."
+          },
+          "company": {
+            "type": "string",
+            "description": "Target company from the job details. Use as role context only; do not ask company-policy or culture questions that are unrelated to the supplied role."
+          },
+          "role": {
+            "type": "string",
+            "description": "Target role or job title. Use it to tailor behavioral questions to the responsibilities and seniority described in the inputs."
+          },
+          "location": {
+            "type": "string",
+            "description": "Job location from the job details. Use as context only; do not ask about relocation, nationality, or other personal circumstances."
+          },
+          "skills_required": {
+            "type": "string",
+            "description": "Semicolon-separated skills from the job details. Use only as context for responsibilities, domain, and collaboration patterns; do not generate technical questions from this field."
+          },
+          "nice_to_have": {
+            "type": "string",
+            "description": "Semicolon-separated optional skills. Use only as context for responsibilities, domain, seniority, and collaboration patterns; do not generate technical questions from this field."
+          },
+          "jd_text": {
+            "type": "string",
+            "description": "Job-description text. Use its responsibilities, domain, seniority, stakeholder relationships, delivery expectations, and collaboration patterns to tailor behavioral questions."
+          }
+        },
+        "required": [
+          "student_name",
+          "student_email",
+          "company",
+          "role",
+          "location",
+          "skills_required",
+          "nice_to_have",
+          "jd_text"
+        ]
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "questions": {
+            "type": "array",
+            "description": "Exactly 10 concise, realistic behavioral or soft-skills interview questions tailored to the supplied role and job description.",
+            "items": {
+              "type": "string",
+              "description": "One interviewer-ready behavioral question. It must not include an answer, explanation, numbering, or markdown."
+            }
+          }
+        },
+        "required": [
+          "questions"
+        ]
+      }
+    }
+  ]
+}

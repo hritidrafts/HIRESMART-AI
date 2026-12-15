@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Job Matcher Agent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "430f7c83-354c-4299-a44a-6c41c6fcdbfd",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Job Matcher Agent",
+      "description": null
+    },
+    "locks": [],
+    "key": "ca474e94-3417-499d-aa1f-e35a05e18eb5"
+  }
+}

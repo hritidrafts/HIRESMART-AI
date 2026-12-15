@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Technical Evaluator Agent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "35cdcd22-d012-4f16-a953-7036570ea963",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Technical Evaluator Agent",
+      "description": null
+    },
+    "locks": [],
+    "key": "be041e72-2b4f-4e72-a73d-dcc9944f0f60"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "resource": "process",
+      "key": "Job Matcher Agent",
+      "id": "processJob Matcher Agent",
+      "value": {
+        "name": {
+          "defaultValue": "Job Matcher Agent",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Job Matcher Agent",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Agent"
+      }
+    },
+    {
+      "resource": "app",
+      "key": "Approval Hub",
+      "id": "appApproval Hub",
+      "value": {
+        "name": {
+          "defaultValue": "Approval Hub",
+          "isExpression": false,
+          "displayName": "App name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Approval Hub",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Technical Evaluator Agent",
+      "id": "processTechnical Evaluator Agent",
+      "value": {
+        "name": {
+          "defaultValue": "Technical Evaluator Agent",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Technical Evaluator",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Agent"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Soft Skill Agent",
+      "id": "processSoft Skill Agent",
+      "value": {
+        "name": {
+          "defaultValue": "Soft Skill Agent",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "SoftSkill Evaluator",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Agent"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "SendEmail",
+      "id": "processSendEmail",
+      "value": {
+        "name": {
+          "defaultValue": "SendEmail",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Send Email",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true"
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "/content/agent.json",
+      "uniqueId": "d9b99842-ab27-4460-b00d-64f7bbba4783",
+      "type": "agent",
+      "input": {
+        "type": "object",
+        "properties": {
+          "studentname": {
+            "type": "string",
+            "description": "Student name provided by the caller. Do not infer qualifications from it."
+          },
+          "email": {
+            "type": "string",
+            "description": "Student email provided by the caller. Do not infer qualifications from it."
+          },
+          "skillset": {
+            "type": "string",
+            "description": "Comma-separated student skills. Normalize case-insensitively and map common synonyms such as js to javascript and excel to spreadsheets."
+          }
+        },
+        "required": [
+          "studentname",
+          "email",
+          "skillset"
+        ]
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "description": "Company from the selected repository job, or empty string if unavailable."
+          },
+          "role": {
+            "type": "string",
+            "description": "Selected job title or role from the repository, or empty string if unavailable."
+          },
+          "location": {
+            "type": "string",
+            "description": "Location from the selected repository job, or empty string if unavailable."
+          },
+          "skills_required": {
+            "type": "string",
+            "description": "Required skills from the selected repository job."
+          },
+          "nice_to_have": {
+            "type": "string",
+            "description": "Optional skills from the selected repository job, or empty string if unavailable."
+          },
+          "min_cgpa": {
+            "type": "string",
+            "description": "Minimum CGPA from the selected repository job, or empty string if unavailable."
+          },
+          "experience_required": {
+            "type": "string",
+            "description": "Experience requirement from the selected repository job, or empty string if unavailable."
+          },
+          "ctc_range_lpa": {
+            "type": "string",
+            "description": "CTC range in LPA from the selected repository job, or empty string if unavailable."
+          },
+          "typical_rounds": {
+            "type": "string",
+            "description": "Typical interview rounds from the selected repository job, or empty string if unavailable."
+          },
+          "jd_text": {
+            "type": "string",
+            "description": "Description text from the selected repository job, without invented additions."
+          },
+          "matching_percentage": {
+            "type": "string",
+            "description": "Required-skill match percentage formatted as a string such as 75%."
+          }
+        },
+        "required": [
+          "company",
+          "role",
+          "location",
+          "skills_required",
+          "nice_to_have",
+          "min_cgpa",
+          "experience_required",
+          "ctc_range_lpa",
+          "typical_rounds",
+          "jd_text",
+          "matching_percentage"
+        ]
+      }
+    }
+  ]
+}

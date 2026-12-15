@@ -1,0 +1,43 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "BPMN",
+    "kind": "process",
+    "type": "processOrchestration",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "08be868f-6f5e-4911-8978-98330e6e8199",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "BPMN",
+        "kind": "package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "ProcessOrchestration",
+      "name": "BPMN",
+      "package": {
+        "key": "0ed98f33-ae70-4749-a064-6bffead4545b"
+      },
+      "packageName": "HIRESMART.AI.agentic.BPMN",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "tags": []
+    },
+    "locks": [],
+    "key": "a83da46c-69a8-42ef-8fb4-b70e27cefaa8",
+    "files": []
+  }
+}

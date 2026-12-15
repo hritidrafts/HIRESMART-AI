@@ -1,0 +1,8 @@
+.local/
+.settings/
+.screenshots/
+.tmh/
+*.nupkg
+*.log
+.DS_Store
+Thumbs.db

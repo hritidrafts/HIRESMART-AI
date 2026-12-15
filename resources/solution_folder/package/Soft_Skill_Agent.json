@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Soft Skill Agent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "277f5ef7-e475-4193-9dbc-d9a0bf79211f",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Soft Skill Agent",
+      "description": null
+    },
+    "locks": [],
+    "key": "2a597f28-90cd-48bb-94bb-d09de0ad026c"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "SolutionId": "e6344cdb-8abc-411d-3337-08df5786ac03",
+  "SolutionName": "HIRESMART AI",
+  "Projects": [
+    {
+      "Id": "430f7c83-354c-4299-a44a-6c41c6fcdbfd",
+      "Type": "Agent",
+      "ProjectRelativePath": "Job Matcher Agent/project.uiproj"
+    },
+    {
+      "Id": "5114820b-7610-464c-a3f8-6b9308d82387",
+      "Type": "Process",
+      "ProjectRelativePath": "SendEmail/project.uiproj"
+    },
+    {
+      "Id": "7fb48ce5-f1b0-4ab7-ad1e-7da4604d6a02",
+      "Type": "WebApp",
+      "ProjectRelativePath": "Approval Hub/project.uiproj"
+    },
+    {
+      "Id": "08be868f-6f5e-4911-8978-98330e6e8199",
+      "Type": "ProcessOrchestration",
+      "ProjectRelativePath": "BPMN/project.uiproj"
+    },
+    {
+      "Id": "277f5ef7-e475-4193-9dbc-d9a0bf79211f",
+      "Type": "Agent",
+      "ProjectRelativePath": "Soft Skill Agent/project.uiproj"
+    },
+    {
+      "Id": "35cdcd22-d012-4f16-a953-7036570ea963",
+      "Type": "Agent",
+      "ProjectRelativePath": "Technical Evaluator Agent/project.uiproj"
+    }
+  ],
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "AutomationHubIdeaUrl": null
+}
